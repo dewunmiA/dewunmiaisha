@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Field Notes — Dewunmi Aisha</title>
+  <meta name="description" content="Field Notes: writing on impact architecture, foresight, and the politics of partnership by Dewunmi Aisha." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600;1,700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-blog">
+  <a class="skip-link" href="#grid">Skip to content</a>
+  <div class="top-thread" aria-hidden="true"></div>
+
+  <header class="blog-header">
+    <div class="wrap">
+      <div class="blog-header__left">
+        <a class="back-link" href="index.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          Back to site
+        </a>
+        <img class="blog-header__sig" src="assets/signature-navy.png" alt="Dewunmi Aisha" />
+      </div>
+      <button class="btn btn-gold" id="newBtn" type="button">+ New entry</button>
+    </div>
+  </header>
+
+  <section class="blog-hero">
+    <div class="wrap">
+      <div class="eyebrow gold">Field Notes</div>
+      <h1>From the <em>Desk.</em></h1>
+      <hr class="gold-rule" />
+      <p>The full archive — writing on impact architecture, foresight, and the politics of partnership.</p>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <div class="toolbar">
+      <div class="filters" id="filters"></div>
+      <div class="eyebrow" id="count"></div>
+    </div>
+    <div class="blog-grid" id="grid"></div>
+  </main>
+
+  <!-- Reader overlay -->
+  <div class="overlay" id="readerOverlay" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="sheet">
+      <button class="close" data-close type="button" aria-label="Close">&times;</button>
+      <div class="reader-cover" id="readerCover"></div>
+      <div class="reader-inner">
+        <div class="tagline">
+          <span class="eyebrow gold" id="readerTag"></span>
+          <span class="eyebrow date" id="readerDate"></span>
+        </div>
+        <h2 id="readerTitle"></h2>
+        <div class="article-body" id="readerBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- New entry overlay -->
+  <div class="overlay" id="formOverlay" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+    <div class="sheet">
+      <button class="close" data-close type="button" aria-label="Close">&times;</button>
+      <div class="form-inner">
+        <div class="eyebrow gold">Field Notes</div>
+        <h2 id="formTitle">New entry</h2>
+        <p>Add a dispatch to the archive. Saved to this browser.</p>
+        <form id="entryForm">
+          <div class="field">
+            <label for="f-title">Title</label>
+            <input id="f-title" name="title" required placeholder="e.g. The quiet power of patient capital" />
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="f-tag">Tag</label>
+              <input id="f-tag" name="tag" list="tagList" placeholder="e.g. Partnerships" />
+              <datalist id="tagList"></datalist>
+            </div>
+            <div class="field">
+              <label for="f-read">Read time</label>
+              <input id="f-read" name="read" placeholder="e.g. 7 min read" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-body">Body</label>
+            <textarea id="f-body" name="body" placeholder="Write your dispatch. Separate paragraphs with a blank line."></textarea>
+            <div class="hint">Tip: leave a blank line between paragraphs.</div>
+          </div>
+          <div class="form-actions">
+            <button type="button" class="btn btn-outline" data-close>Cancel</button>
+            <button type="submit" class="btn btn-primary">Publish entry</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
