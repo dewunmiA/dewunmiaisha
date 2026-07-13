@@ -61,10 +61,8 @@
     if (!navLinks.length) return;
     // Map each nav link to the section(s) it represents
     var map = {
-      portfolio: ['hero', 'philosophy', 'journey', 'portfolio'],
-      speaking: ['speaking', 'recognition'],
-      blog: ['blog'],
-      contact: ['contact']
+      portfolio: ['hero', 'specialize', 'portfolio'],
+      contact: ['blog', 'testimonials', 'partners', 'contact']
     };
     var onScroll = function () {
       var y = window.pageYOffset + 120;
